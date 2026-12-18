@@ -6,7 +6,7 @@
 
 键盘一响，噜噜就伸爪。你挪鼠标，它也跟着动。三分钟没动静，它就趴在键盘上，轻轻打呼噜。
 
-**噜噜1.9可免费使用。** [下载Mac安装包（ZIP）](../../releases/download/demo-v1/lulu-desktop-pet-macos-v1.9.zip) · [下载22秒静音演示（MP4）](../../releases/download/demo-v1/lulu-desktop-pet-demo.mp4)
+**噜噜1.9可免费使用。** [下载Mac安装包（ZIP）](../../releases/download/demo-v1/lulu-desktop-pet-macos-v1.9.zip) · [下载横屏演示（MP4）](../../releases/download/demo-v1/lulu-desktop-pet-demo.mp4)
 
 解压ZIP，将「噜噜.app」移到「应用程序」文件夹。此版本使用临时签名，未经Apple公证；macOS可能阻止打开。请勿关闭系统安全保护。参阅[Apple的安全说明](https://support.apple.com/zh-cn/102445)。
 
@@ -16,13 +16,13 @@
 
 **键盘隐私：**只有开启键盘反馈并授予macOS「输入监控」权限，噜噜才会根据物理键位做动作。它不读取输入的文字，不保存按键历史，也不上传输入。macOS启用安全输入时会暂停键位反馈，也可手动隐藏反馈。鼠标跟随不需要键盘授权。
 
-视频为独立渲染，未录制真实用户桌面。角色图稿由AI辅助制作，应用里的呼噜声由代码合成；演示视频没有音轨。
+视频为独立渲染，未录制真实用户桌面。角色图稿由AI辅助制作，应用里的呼噜声由代码合成；横屏演示只保留噜噜睡着时的呼噜声，没有旁白、音乐或其他音效。
 
 ## English
 
 Tap a key and Lulu taps along. Move your mouse and Lulu follows. After three minutes without input, the capybara settles onto the keyboard and starts to snore softly.
 
-**Lulu 1.9 is free to use.** [Download for Mac (ZIP)](../../releases/download/demo-v1/lulu-desktop-pet-macos-v1.9.zip) · [Download the 22-second silent demo (MP4)](../../releases/download/demo-v1/lulu-desktop-pet-demo.mp4)
+**Lulu 1.9 is free to use.** [Download for Mac (ZIP)](../../releases/download/demo-v1/lulu-desktop-pet-macos-v1.9.zip) · [Download the widescreen demo (MP4)](../../releases/download/demo-v1/lulu-desktop-pet-demo.mp4)
 
 Unzip the download and move “噜噜.app” to Applications. This build is ad hoc signed and is not notarized by Apple. macOS may block it; do not disable system security protections. See [Apple’s guidance](https://support.apple.com/en-us/102445).
 
@@ -32,11 +32,11 @@ Right-click Lulu or click the little orange in the macOS menu bar to mirror Lulu
 
 **Input privacy:** Keyboard animation works only after you enable it and grant macOS Input Monitoring. Lulu reacts to physical key positions. It does not read typed text, keep keystroke history, or upload input. Key feedback pauses during macOS Secure Input and can also be hidden manually. Mouse tracking works without keyboard permission.
 
-The demo was rendered separately without recording a real user’s desktop. The character artwork is AI-assisted, and the app synthesizes the snoring in code. The demo video has no audio track.
+The demo was rendered separately without recording a real user’s desktop. The character artwork is AI-assisted, and the app synthesizes the snoring in code. The widescreen demo keeps only Lulu’s snoring, with no narration, music, or other sound effects.
 
 ## SHA-256
 
 - `lulu-desktop-pet-macos-v1.9.zip`: `387f885967f3058f4114a6e9ea0b59cf1e365b8e58482567c78f32cc9aa0c352`
-- `lulu-desktop-pet-demo.mp4`: `70c21c22baa09d1d2515f8e31453125f13862812b03d6746fc65e7d2dfaf507b`
+- `lulu-desktop-pet-demo.mp4`: `bc3dfcca6ca771902f535f1d00a1f6bc2f5cf91479dfbf233fe19e7d895601bb`
 
 本仓库不发布源代码、模型或制作素材。 / The source code, models, and production assets are not included.
